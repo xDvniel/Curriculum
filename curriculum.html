@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Mi Currículum</title>
+
+    <!--Bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!--jQuery-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!--CSS-->
+    <link rel="stylesheet" href="curriculum.css">
+</head>
+<body class="bg-light">
+
+    <!--Header-->
+    <header class="text-center py-5 bg-primary text-white shadow-sm">
+        <h1 class="mb-1">Daniel Jesús Mandiola Contreras</h1>
+        <p class="mb-0 fs-5">Ayudante mecánico con mucha experiencia en el área.</p>
+        <a href="#contacto" class="btn btn-light mt-3">Ir a contacto</a>
+    </header>
+
+    <main class="container my-4">
+
+        <!-- Panadero -->
+        <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h2 class="h5 text-primary">Panadero de almacén</h2>
+                <ul class="list-group list-group-flush mt-2">
+                    <li class="list-group-item">Amasar</li>
+                    <li class="list-group-item">Formar el pan</li>
+                    <li class="list-group-item">Hornear</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Desabolladura -->
+        <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h2 class="h5 text-primary">Desabolladura y pintura de autos en taller</h2>
+                <ul class="list-group list-group-flush mt-2">
+                    <li class="list-group-item">Desabollar</li>
+                    <li class="list-group-item">Pintar</li>
+                    <li class="list-group-item">Lijar</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Mecánico -->
+        <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h2 class="h5 text-primary">Ayudante mecánico</h2>
+                <ul class="list-group list-group-flush mt-2">
+                    <li class="list-group-item">Mantención general</li>
+                    <li class="list-group-item">Desabolladura y pintura</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Habilidades -->
+        <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h2 class="h5 text-primary">Habilidades</h2>
+                <ul class="list-group list-group-flush mt-2">
+                    <li class="list-group-item">Hacer pan</li>
+                    <li class="list-group-item">Desabolladura y pintura</li>
+                    <li class="list-group-item">Mecánica</li>
+                    <li class="list-group-item">Mantención y reparación</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Formulario -->
+        <div id="contacto" class="container mt-5">
+            <h2 class="mb-4">Contacto</h2>
+
+            <form id="contactForm">
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre y Apellido</label>
+                    <input type="text" id="nombre" class="form-control" placeholder="Nombre y apellido">
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label">Correo electrónico</label>
+                    <input type="email" id="email" class="form-control" placeholder="ejemplo@gmail.com">
+                </div>
+
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">Mensaje</label>
+                    <textarea id="mensaje" class="form-control" rows="4" placeholder="Agrega tu mensaje aquí."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </form>
+
+            <div id="resultado" class="mt-3 fw-bold"></div>
+        </div>
+        
+        <!--Sobre mi-->
+        <div class="sobre-mi-fixed">
+            <h4>Sobre mí</h4>
+            <p>Persona motivada, de aprendizaje rápido con fortalezas en mecánica automotriz.
+                Chileno de 24 años de Antofagasta.
+            </p>
+        </div>
+
+    </main>
+
+    <!-- Footer fijo -->
+    <footer class="footer-fijo">
+        <p class="mb-0">
+            Correo: 
+            <a href="mailto:daniel.mandiola.c@gmail.com">daniel.mandiola.c@gmail.com</a>
+        </p>
+    </footer>
+
+    <!--JavaScript-->
+    <script src="curriculum.js"></script>
+
+    <!--Smooth scroll-->
+    <script>
+        $(document).on("click", "a[href^='#']", function(e){
+            e.preventDefault();
+            let destino = $($(this).attr("href"));
+            if(destino.length){
+                $("html, body").animate(
+                    { scrollTop: destino.offset().top - 20 },
+                    600
+                );
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+/* Footer fijo */
+.footer-fijo {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0d6efd;
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    font-weight: 500;
+    z-index: 9999;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.2);
+}
+
+.footer-fijo a {
+    color: white;
+    text-decoration: underline;
+}
+
+/*Formulario*/
+#contactForm {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border: 1px solid #e4e4e4;
+}
+
+.container h2 {
+    color: #0d6efd;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+#contactForm .form-control {
+    border-radius: 10px;
+    border: 1px solid #bcd0ff;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+#contactForm .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 6px rgba(13,110,253,0.4);
+}
+
+#contactForm button {
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+#resultado {
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+body {
+    padding-bottom: 60px;
+}
+
+/*Sobre mi*/
+.sobre-mi-fixed {
+    position: fixed;
+    top: 350px;
+    left: 15px;
+    width: 220px;
+    background: #ffffff;
+    border: 1px solid #e4e4e4;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    z-index: 999;
+}
+
+.sobre-mi-fixed h4 {
+    margin: 0 0 10px;
+    color: #0d6efd;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
